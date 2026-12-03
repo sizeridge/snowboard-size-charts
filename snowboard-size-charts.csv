@@ -1,0 +1,14 @@
+# SizeRidge, https://sizeridge.com/snowboard-size-chart-comparison/ - charts read 2 December 2026. Empty max = "and up". Free to reuse with a link.
+weight_lb,weight_kg,jones_min_cm,jones_max_cm,rei_min_cm,rei_max_cm,tactics_all_mountain_cm,midpoint_spread_cm
+100,45,140,145,,,140,2.5
+110,50,142,147,128,136,143,12.5
+120,54,144,149,133,141,143,9.5
+130,59,146,151,139,147,147,5.5
+140,64,148,153,144,152,150,2.5
+150,68,150,155,149,157,153,0.5
+160,73,152,157,154,162,156,3.5
+170,77,154,159,159,167,160,6.5
+180,82,156,161,160,,160,1.5
+190,86,158,163,160,,163,3
+200,91,160,165,160,,165,5
+210,95,162,167,160,,165,5
